@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Mentions légales | SoloTofs Cars",
+    title: "Mentions légales | Solotofs Cars",
     description:
-        "Mentions légales du site SoloTofs Cars, garage automobile à Gilly-sur-Isère en Savoie.",
+        "Mentions légales du site Solotofs Cars, garage automobile à Gilly-sur-Isère en Savoie.",
     keywords: [
         "mentions légales solotofs cars",
         "solotofs cars",
@@ -13,17 +13,17 @@ export const metadata: Metadata = {
         "garage gilly-sur-isère",
     ],
     openGraph: {
-        title: "Mentions légales | SoloTofs Cars",
+        title: "Mentions légales | Solotofs Cars",
         description:
-            "Consultez les mentions légales du site SoloTofs Cars, garage automobile à Gilly-sur-Isère.",
+            "Consultez les mentions légales du site Solotofs Cars, garage automobile à Gilly-sur-Isère.",
         url: "https://solotofs-cars.fr/mentions-legales",
-        siteName: "SoloTofs Cars",
+        siteName: "Solotofs Cars",
         images: [
             {
                 url: "https://solotofs-cars.fr/shareimage.webp",
                 width: 1200,
                 height: 630,
-                alt: "SoloTofs Cars - Mentions légales",
+                alt: "Solotofs Cars - Mentions légales",
             },
         ],
     },

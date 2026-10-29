@@ -15,7 +15,7 @@ export default function PolitiqueConfidentialitePage() {
                         <a href="https://solotofs-cars.fr" className="text-[#3fa0ff] underline">
                             https://solotofs-cars.fr
                         </a>{" "}
-                        sur la manière dont SoloTofs Cars collecte, utilise et protège les données
+                        sur la manière dont Solotofs Cars collecte, utilise et protège les données
                         personnelles dans le cadre de ses prestations de mécanique automobile.
                     </p>
                 </section>
@@ -23,7 +23,7 @@ export default function PolitiqueConfidentialitePage() {
                 <section>
                     <h2 className="text-xl font-semibold">2. Données collectées</h2>
                     <p>
-                        Lors de l'utilisation du formulaire de contact, SoloTofs Cars collecte uniquement
+                        Lors de l'utilisation du formulaire de contact, Solotofs Cars collecte uniquement
                         les informations nécessaires au traitement de votre demande :
                     </p>
                     <ul className="list-disc pl-6 mt-2 space-y-1">
@@ -62,7 +62,7 @@ export default function PolitiqueConfidentialitePage() {
                     <h2 className="text-xl font-semibold">5. Partage des données</h2>
                     <p>
                         Les données personnelles ne sont en aucun cas partagées, cédées ou revendues à des tiers.
-                        Elles sont utilisées uniquement par SoloTofs Cars dans le cadre de votre demande.
+                        Elles sont utilisées uniquement par Solotofs Cars dans le cadre de votre demande.
                     </p>
                 </section>
 
@@ -92,8 +92,16 @@ export default function PolitiqueConfidentialitePage() {
                 <section>
                     <h2 className="text-xl font-semibold">8. Cookies et analyse</h2>
                     <p>
-                        Le site n'utilise aucun cookie publicitaire ni traceur de navigation. Des outils techniques
-                        ou statistiques anonymes peuvent être utilisés pour améliorer les performances du site.
+                        Avec votre accord, le site utilise <strong>Google Ads</strong> (Google Ireland Ltd) afin de
+                        mesurer l'efficacité de nos annonces publicitaires, ainsi que <strong>Google Maps</strong> pour
+                        afficher la carte d'accès au garage. Ces services peuvent déposer des cookies sur votre
+                        appareil. Aucun de ces cookies n'est déposé tant que vous n'avez pas cliqué sur « Accepter »
+                        dans le bandeau prévu à cet effet.
+                    </p>
+                    <p>
+                        Votre choix est conservé dans votre navigateur. Vous pouvez le modifier à tout moment via le
+                        lien « Gérer les cookies » en bas de chaque page. Les cookies sont conservés 13 mois au
+                        maximum.
                     </p>
                 </section>
 
@@ -101,7 +109,7 @@ export default function PolitiqueConfidentialitePage() {
                     <h2 className="text-xl font-semibold">9. Responsable du traitement</h2>
                     <p>
                         Le responsable du traitement des données est <strong>Batikan OZKAN</strong>, gérant de la
-                        société <strong>SoloTofs Cars SARL</strong> - SIRET 980 921 654 00011 - 44 Impasse Ampère,
+                        société <strong>Solotofs Cars SARL</strong> - SIRET 980 921 654 00011 - 44 Impasse Ampère,
                         73200 Gilly-sur-Isère, France.
                     </p>
                 </section>

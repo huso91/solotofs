@@ -22,7 +22,7 @@ export default function MentionsLegalesPage() {
                     <h2 className="text-xl font-semibold">2. Éditeur du site</h2>
                     <p>
                         Le présent site internet est édité par :<br />
-                        <strong>SoloTofs Cars SARL</strong><br />
+                        <strong>Solotofs Cars SARL</strong><br />
                         SIRET : 980 921 654 00011<br />
                         Siège social : 44 Impasse Ampère, 73200 Gilly-sur-Isère, France.<br />
                         Directeur de la publication : <strong>Batikan OZKAN</strong><br />
@@ -34,7 +34,7 @@ export default function MentionsLegalesPage() {
                 <section>
                     <h2 className="text-xl font-semibold">3. Hébergeur du site</h2>
                     <p>
-                        Le site <strong>SoloTofs Cars</strong> est hébergé par :<br />
+                        Le site <strong>Solotofs Cars</strong> est hébergé par :<br />
                         <strong>Vercel Inc.</strong><br />
                         Adresse : 340 S Lemon Ave #4133, Walnut, CA 91789, États-Unis.<br />
                         Site web :{" "}
@@ -47,7 +47,7 @@ export default function MentionsLegalesPage() {
                 <section>
                     <h2 className="text-xl font-semibold">4. Activité de l'entreprise</h2>
                     <p>
-                        <strong>SoloTofs Cars</strong> est un garage automobile spécialisé en :
+                        <strong>Solotofs Cars</strong> est un garage automobile spécialisé en :
                     </p>
                     <ul className="list-disc list-inside mt-2">
                         <li>Mécanique générale : vidange, freins, embrayage, distribution</li>
@@ -92,7 +92,7 @@ export default function MentionsLegalesPage() {
                     <h2 className="text-xl font-semibold">7. Propriété intellectuelle</h2>
                     <p>
                         L'ensemble du contenu du site (textes, images, graphismes, logo, vidéos, etc.)
-                        est la propriété exclusive de <strong>SoloTofs Cars</strong> ou fait l'objet
+                        est la propriété exclusive de <strong>Solotofs Cars</strong> ou fait l'objet
                         d'une autorisation d'utilisation. Toute reproduction ou utilisation non autorisée
                         est strictement interdite.
                     </p>
@@ -101,7 +101,7 @@ export default function MentionsLegalesPage() {
                 <section>
                     <h2 className="text-xl font-semibold">8. Limitations de responsabilité</h2>
                     <p>
-                        <strong>SoloTofs Cars</strong> s'efforce d'assurer l'exactitude et la mise à jour
+                        <strong>Solotofs Cars</strong> s'efforce d'assurer l'exactitude et la mise à jour
                         des informations diffusées sur son site. Cependant, elle ne saurait être tenue
                         responsable de toute erreur, omission ou interruption du service.
                     </p>
@@ -110,7 +110,7 @@ export default function MentionsLegalesPage() {
                 <section>
                     <h2 className="text-xl font-semibold">9. Modification des mentions légales</h2>
                     <p>
-                        <strong>SoloTofs Cars</strong> se réserve le droit de modifier à tout moment
+                        <strong>Solotofs Cars</strong> se réserve le droit de modifier à tout moment
                         les présentes mentions légales. L'utilisateur est invité à les consulter régulièrement.
                     </p>
                 </section>

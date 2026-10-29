@@ -3,10 +3,11 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Nos_engagements from "@/components/nos_engagements";
 import Pret_a_liberer from "@/components/Pret_a_liberer";
-import PresentationSoloTofs from "@/components/presentationsolotofs";
+import PresentationSolotofs from "@/components/presentationsolotofs";
 import Nos_prestations from "@/components/Nos_prestations";
 import EtapesSection from "@/components/EtapesSection";
 import FaqSection from "@/components/FaqSection";
+import ConsentMap from "@/components/ConsentMap";
 
 const quickServices = [
     {
@@ -50,7 +51,7 @@ export default function Home() {
             <section className="relative h-[100dvh] flex items-center justify-center overflow-hidden">
                 <Image
                     src="/A_changer_plustard/banniere.webp"
-                    alt="Garage automobile SoloTofs Cars"
+                    alt="Garage automobile Solotofs Cars"
                     fill
                     priority
                     className="object-cover brightness-[0.72]"
@@ -99,7 +100,7 @@ export default function Home() {
 
             <Pret_a_liberer />
 
-            <PresentationSoloTofs />
+            <PresentationSolotofs />
 
             <section id="atelier" className="py-24 border-t border-white/10 bg-[#0d1118]">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
@@ -108,7 +109,7 @@ export default function Home() {
                     </h2>
 
                     <p className="text-neutral-400 max-w-3xl mx-auto mb-16 leading-relaxed">
-                        SoloTofs Cars intervient sur vos besoins essentiels : entretenir, réparer,
+                        Solotofs Cars intervient sur vos besoins essentiels : entretenir, réparer,
                         diagnostiquer et sécuriser votre véhicule. L'objectif est simple :
                         vous remettre sur la route avec une voiture fiable et un devis compris.
                     </p>
@@ -191,7 +192,7 @@ export default function Home() {
                                 73200 Gilly-sur-Isère
                             </p>
                             <a
-                                href="https://maps.google.com/?q=SoloTofs+Cars,+44+Impasse+Amp%C3%A8re,+73200+Gilly-sur-Is%C3%A8re"
+                                href="https://maps.google.com/?q=Solotofs+Cars,+44+Impasse+Amp%C3%A8re,+73200+Gilly-sur-Is%C3%A8re"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex mt-4 rounded-full border border-[#3fa0ff]/40 px-5 py-2.5 text-sm font-semibold text-[#3fa0ff] hover:bg-[#3fa0ff]/10 transition-colors"
@@ -202,7 +203,7 @@ export default function Home() {
                     </div>
 
                     <p className="mt-8 text-center text-neutral-400 text-sm">
-                        Ouvert du lundi au vendredi : 9h00 - 12h00 / 14h00 - 18h00
+                        Lundi : 9h00 - 18h00 · Mardi au vendredi : 9h00 - 12h00 / 13h30 - 18h00 · Fermé le week-end
                     </p>
                 </div>
             </section>
@@ -210,18 +211,10 @@ export default function Home() {
             <section className="px-6 sm:px-10 py-16 bg-white text-black">
                 <div className="max-w-6xl mx-auto">
                     <h2 className="text-2xl sm:text-3xl font-bold text-center mb-6">
-                        Retrouvez <span className="text-[#3fa0ff]">SoloTofs Cars</span> à Gilly-sur-Isère
+                        Retrouvez <span className="text-[#3fa0ff]">Solotofs Cars</span> à Gilly-sur-Isère
                     </h2>
                     <div id="contact-map" className="rounded-xl overflow-hidden shadow-lg border border-gray-200">
-                        <iframe
-                            src="https://www.google.com/maps?q=SoloTofs%20Cars%2044%20Impasse%20Amp%C3%A8re%2073200%20Gilly-sur-Is%C3%A8re&output=embed"
-                            width="100%"
-                            height="570"
-                            style={{ border: 0 }}
-                            allowFullScreen
-                            loading="lazy"
-                            referrerPolicy="no-referrer-when-downgrade"
-                        />
+                        <ConsentMap />
                     </div>
                 </div>
             </section>

@@ -34,12 +34,12 @@ export default function Header() {
             <div className="hidden md:flex items-center justify-end px-6 h-10 border-b border-white/10 text-sm font-semibold tracking-wide text-neutral-300">
                 <div className="flex items-center gap-3">
                     <a
-                        href="https://maps.google.com/?q=44+Impasse+Ampere,+73200+Gilly-sur-Isere"
+                        href="https://maps.google.com/?q=44+Impasse+Amp%C3%A8re,+73200+Gilly-sur-Is%C3%A8re"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-[#3fa0ff] transition-colors"
                     >
-                        44 Impasse Ampere, 73200 Gilly-sur-Isere
+                        44 Impasse Ampère, 73200 Gilly-sur-Isère
                     </a>
                     <span className="text-neutral-500">-</span>
                     <a href={`tel:${phone}`} className="hover:text-[#3fa0ff] transition-colors">
@@ -52,7 +52,7 @@ export default function Header() {
                 <Link href="/" className="flex items-center">
                     <img
                         src="/LOGO-BLANC-SOLOTOFS-CARS-PNG-SANS-FOND--e1727252949573.png"
-                        alt="SoloTofs Cars"
+                        alt="Solotofs Cars"
                         className="h-14 w-auto cursor-pointer hover:opacity-90 transition-opacity"
                     />
                 </Link>
@@ -96,7 +96,7 @@ export default function Header() {
                         ))}
 
                         <div className="pt-4 border-t border-white/10 w-2/3 text-center text-neutral-400 text-sm">
-                            <p>44 Impasse Ampere, 73200 Gilly-sur-Isere</p>
+                            <p>44 Impasse Ampère, 73200 Gilly-sur-Isère</p>
                             <a
                                 href={`tel:${phone}`}
                                 className="block mt-2 text-[#3fa0ff] hover:text-[#5ab4ff]"

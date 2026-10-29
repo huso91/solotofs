@@ -1,13 +1,13 @@
 import Image from "next/image";
 
-export default function PresentationSoloTofs() {
+export default function PresentationSolotofs() {
     return (
         <section id="presentation" className="relative py-24 border-t border-white/10 bg-[#0b0e13]">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                 <div className="relative w-full h-[300px] sm:h-[400px] md:h-[480px] rounded-2xl overflow-hidden shadow-[0_0_25px_rgba(63,160,255,0.2)]">
                     <Image
                         src="/A_changer_plustard/pres.jpg"
-                        alt="Garage SoloTofs Cars à Gilly-sur-Isère"
+                        alt="Garage Solotofs Cars à Gilly-sur-Isère"
                         fill
                         className="object-cover object-center hover:scale-105 transition-transform duration-700 ease-out"
                     />
@@ -16,12 +16,12 @@ export default function PresentationSoloTofs() {
 
                 <div className="space-y-6">
                     <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
-                        L'expertise <span className="text-[#3fa0ff]">SoloTofs Cars</span>
+                        L'expertise <span className="text-[#3fa0ff]">Solotofs Cars</span>
                     </h2>
 
                     <p className="text-neutral-300 leading-relaxed">
                         Basé à <span className="font-semibold text-white">Gilly-sur-Isère</span>,
-                        <span className="text-[#3fa0ff] font-semibold"> SoloTofs Cars </span>
+                        <span className="text-[#3fa0ff] font-semibold"> Solotofs Cars </span>
                         accompagne les automobilistes pour l'entretien, le diagnostic et la réparation
                         de véhicules de toutes marques.
                     </p>

@@ -1,27 +1,27 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Politique de Confidentialité | SoloTofs Cars",
+    title: "Politique de Confidentialité | Solotofs Cars",
     description:
-        "Découvrez comment SoloTofs Cars collecte, utilise et protège vos données personnelles dans le respect du RGPD.",
+        "Découvrez comment Solotofs Cars collecte, utilise et protège vos données personnelles dans le respect du RGPD.",
     keywords: [
-        "politique de confidentialité SoloTofs Cars",
+        "politique de confidentialité Solotofs Cars",
         "protection des données automobile",
         "garage Gilly-sur-Isère confidentialité",
         "données personnelles Savoie",
     ],
     openGraph: {
-        title: "Politique de Confidentialité | SoloTofs Cars",
+        title: "Politique de Confidentialité | Solotofs Cars",
         description:
-            "SoloTofs Cars protège vos données personnelles conformément au RGPD.",
+            "Solotofs Cars protège vos données personnelles conformément au RGPD.",
         url: "https://solotofs-cars.fr/politique-confidentialite",
-        siteName: "SoloTofs Cars",
+        siteName: "Solotofs Cars",
         images: [
             {
                 url: "https://solotofs-cars.fr/shareimage.webp",
                 width: 1200,
                 height: 630,
-                alt: "SoloTofs Cars - Politique de confidentialité",
+                alt: "Solotofs Cars - Politique de confidentialité",
             },
         ],
     },

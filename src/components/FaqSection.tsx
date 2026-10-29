@@ -26,9 +26,23 @@ const faqs = [
     },
 ];
 
+const faqStructuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+};
+
 export default function FaqSection() {
     return (
         <section id="faq" className="py-24 border-t border-white/10 bg-[#0d1118]">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
+            />
             <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-white text-center mb-4">
                     Foire aux <span className="text-[#3fa0ff]">questions</span>

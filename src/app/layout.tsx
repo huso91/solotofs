@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import Script from "next/script";
+import CookieConsent from "@/components/CookieConsent";
+import MobileCallButton from "@/components/MobileCallButton";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -15,34 +16,22 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
     metadataBase: new URL("https://solotofs-cars.fr"),
-    title: "SoloTofs Cars | Garage auto à Gilly-sur-Isère (Savoie)",
+    title: "Solotofs Cars | Garage auto à Gilly-sur-Isère (Savoie)",
     description:
         "Garage automobile à Gilly-sur-Isère : mécanique générale, entretien, pneus, freinage, distribution, climatisation et diagnostic auto.",
-    keywords: [
-        "garage automobile savoie",
-        "garage gilly-sur-isère",
-        "garage albertville",
-        "mécanique générale",
-        "entretien auto",
-        "vidange freins distribution embrayage",
-        "diagnostic automobile",
-        "garage pneus savoie",
-        "freinage automobile",
-        "climatisation automobile",
-    ],
     robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     openGraph: {
-        title: "SoloTofs Cars - Garage automobile à Gilly-sur-Isère",
+        title: "Solotofs Cars - Garage automobile à Gilly-sur-Isère",
         description:
-            "SoloTofs Cars, garage auto en Savoie : entretien, mécanique, pneus, freinage, distribution, climatisation et diagnostics à Gilly-sur-Isère.",
+            "Solotofs Cars, garage auto en Savoie : entretien, mécanique, pneus, freinage, distribution, climatisation et diagnostics à Gilly-sur-Isère.",
         url: "https://solotofs-cars.fr",
-        siteName: "SoloTofs Cars",
+        siteName: "Solotofs Cars",
         images: [
             {
                 url: "https://solotofs-cars.fr/shareimage.webp",
                 width: 1200,
                 height: 630,
-                alt: "SoloTofs Cars - Garage automobile à Gilly-sur-Isère",
+                alt: "Solotofs Cars - Garage automobile à Gilly-sur-Isère",
             },
         ],
     },
@@ -59,9 +48,9 @@ export default function RootLayout({
     const structuredData = {
         "@context": "https://schema.org",
         "@type": "AutoRepair",
-        name: "SoloTofs Cars",
+        name: "Solotofs Cars",
         url: "https://solotofs-cars.fr",
-        logo: "https://solotofs-cars.fr/shareimage.webp",
+        logo: "https://solotofs-cars.fr/LOGO-BLANC-SOLOTOFS-CARS-PNG-SANS-FOND--e1727252949573.png",
         image: "https://solotofs-cars.fr/shareimage.webp",
         description:
             "Garage automobile à Gilly-sur-Isère : mécanique générale, entretien, pneus, freinage, distribution, climatisation et diagnostics.",
@@ -79,7 +68,26 @@ export default function RootLayout({
             longitude: 6.3525,
         },
         telephone: "+33 4 23 32 41 04",
-        openingHours: "Mo-Fr 09:00-12:00,14:00-18:00",
+        openingHoursSpecification: [
+            {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: "Monday",
+                opens: "09:00",
+                closes: "18:00",
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Friday"],
+                opens: "09:00",
+                closes: "12:00",
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Friday"],
+                opens: "13:30",
+                closes: "18:00",
+            },
+        ],
         priceRange: "€€",
         sameAs: [
             "https://www.instagram.com/solotofs_cars/",
@@ -120,25 +128,12 @@ export default function RootLayout({
             <head>
                 <meta charSet="UTF-8" />
                 <meta property="og:image" content="https://solotofs-cars.fr/shareimage.webp" />
-                <meta property="og:site_name" content="SoloTofs Cars" />
+                <meta property="og:site_name" content="Solotofs Cars" />
                 <meta name="theme-color" content="#0b0e13" />
                 <meta
                     name="google-site-verification"
                     content="ommAe_hpfJK-R3MnWjo9vZczHf7X-mIa2pnJJAs8GLA"
                 />
-
-                <Script
-                    src="https://www.googletagmanager.com/gtag/js?id=AW-18051407127"
-                    strategy="afterInteractive"
-                />
-                <Script id="google-ads-tag" strategy="afterInteractive">
-                    {`
-                        window.dataLayer = window.dataLayer || [];
-                        function gtag(){dataLayer.push(arguments);}
-                        gtag('js', new Date());
-                        gtag('config', 'AW-18051407127');
-                    `}
-                </Script>
 
                 <script
                     type="application/ld+json"
@@ -161,22 +156,17 @@ export default function RootLayout({
                 <link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
                 <link rel="manifest" href="/images/manifest.json" />
                 <meta name="msapplication-TileColor" content="#ffffff" />
-                <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
+                <meta name="msapplication-TileImage" content="/images/ms-icon-144x144.png" />
 
-                <link rel="preconnect" href="https://fonts.googleapis.com" />
-                <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-                <link
-                    href="https://fonts.googleapis.com/css2?family=Didact+Gothic&family=Lora&display=swap"
-                    rel="stylesheet"
-                />
                 <link rel="preload" as="image" href="/A_changer_plustard/banniere.webp" type="image/webp" />
-                <link rel="preload" as="image" href="/shareimage.webp" type="image/webp" />
             </head>
 
             <body
                 className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#0b0e13] text-[#e6e6e6]`}
             >
                 {children}
+                <MobileCallButton />
+                <CookieConsent />
             </body>
         </html>
     );

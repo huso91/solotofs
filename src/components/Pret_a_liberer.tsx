@@ -8,7 +8,7 @@ export default function Pret_a_liberer() {
 
                 <p className="mt-4 text-neutral-300 max-w-2xl mx-auto">
                     Entretien, panne, voyant allumé, freins, pneus ou contrôle avant trajet :
-                    SoloTofs Cars vous accueille à Gilly-sur-Isère avec un service clair et soigné.
+                    Solotofs Cars vous accueille à Gilly-sur-Isère avec un service clair et soigné.
                 </p>
 
                 <div className="mt-10 flex flex-wrap justify-center gap-4">

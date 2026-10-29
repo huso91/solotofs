@@ -42,7 +42,7 @@ export default function Nos_prestations() {
                         Nos prestations de <span className="text-[#3fa0ff]">mécanique automobile</span>
                     </h2>
                     <p className="text-neutral-400 leading-relaxed">
-                        SoloTofs Cars prend en charge l'entretien et les réparations de votre véhicule
+                        Solotofs Cars prend en charge l'entretien et les réparations de votre véhicule
                         avec une approche claire : diagnostic sérieux, devis expliqué et intervention soignée.
                     </p>
                 </div>

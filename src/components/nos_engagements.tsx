@@ -39,7 +39,7 @@ export default function Nos_engagements() {
         <section id="engagements" className="relative py-24 border-t border-white/10 text-white">
             <Image
                 src="/bmw_engagement.webp"
-                alt="Atelier mécanique SoloTofs Cars"
+                alt="Atelier mécanique Solotofs Cars"
                 fill
                 className="object-cover brightness-[0.35]"
                 priority
