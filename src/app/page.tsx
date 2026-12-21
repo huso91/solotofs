@@ -54,26 +54,26 @@ export default function Home() {
                     alt="Garage automobile Solotofs Cars"
                     fill
                     priority
-                    className="object-cover brightness-[0.72]"
+                    className="object-cover brightness-[0.72] hero-zoom"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-b from-[#0b0e13]/40 via-[#0b0e13]/65 to-[#0b0e13]/95" />
 
                 <div className="relative z-10 text-center px-6 sm:px-10 max-w-3xl">
-                    <p className="uppercase tracking-widest text-neutral-300 text-xs sm:text-sm md:text-base mb-3">
+                    <p className="hero-fade-up uppercase tracking-widest text-neutral-300 text-xs sm:text-sm md:text-base mb-3">
                         SOLOTOFS-CARS
                     </p>
 
-                    <h1 className="font-extrabold uppercase leading-[1.05] md:leading-[1.1] lg:leading-[1.15] text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)] text-balance">
+                    <h1 style={{ animationDelay: "0.2s" }} className="hero-fade-up font-extrabold uppercase leading-[1.05] md:leading-[1.1] lg:leading-[1.15] text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)] text-balance">
                         Garage auto à <br />
                         <span className="text-[#3fa0ff]">Gilly-sur-Isère</span>
                     </h1>
 
-                    <p className="mt-5 text-neutral-300 text-sm sm:text-base md:text-lg lg:text-xl uppercase tracking-wide">
+                    <p style={{ animationDelay: "0.4s" }} className="hero-fade-up mt-5 text-neutral-300 text-sm sm:text-base md:text-lg lg:text-xl uppercase tracking-wide">
                         Mécanique générale - Entretien - Diagnostic - Pneumatiques
                     </p>
 
-                    <div className="mt-8 flex flex-wrap justify-center gap-4">
+                    <div style={{ animationDelay: "0.6s" }} className="hero-fade-up mt-8 flex flex-wrap justify-center gap-4">
                         <a
                             href="/#prestations"
                             className="inline-flex items-center rounded-full border border-[#3fa0ff]/50 px-6 py-3 text-sm font-semibold text-[#3fa0ff] hover:bg-[#3fa0ff]/10 transition-colors"
