@@ -20,7 +20,7 @@ export default function Header() {
         { href: "/#prestations", label: "PRESTATIONS" },
         { href: "/#etapes", label: "PRISE EN CHARGE" },
         { href: "/#engagements", label: "ENGAGEMENTS" },
-        { href: "/#contact", label: "CONTACT" },
+        { href: "/contact", label: "CONTACT" },
     ];
 
     return (
@@ -70,7 +70,7 @@ export default function Header() {
                 </nav>
 
                 <a
-                    href="/#contact"
+                    href="/contact"
                     className="hidden sm:inline-flex items-center rounded-full bg-[#3fa0ff] text-[#0b0e13] px-5 py-2.5 font-semibold hover:bg-[#5ab4ff] transition-colors"
                 >
                     Demander un devis

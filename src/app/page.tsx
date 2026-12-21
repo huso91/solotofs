@@ -81,7 +81,7 @@ export default function Home() {
                             Services
                         </a>
                         <a
-                            href="/#contact"
+                            href="/contact"
                             className="inline-flex items-center rounded-full bg-[#3fa0ff] text-[#0b0e13] px-6 py-3 text-sm font-semibold hover:bg-[#5ab4ff] transition-colors"
                         >
                             Voir les coordonnées

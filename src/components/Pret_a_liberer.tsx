@@ -13,7 +13,7 @@ export default function Pret_a_liberer() {
 
                 <div className="mt-10 flex flex-wrap justify-center gap-4">
                     <a
-                        href="#contact"
+                        href="/contact"
                         className="inline-flex items-center gap-2 bg-[#3fa0ff] text-[#0b0e13] px-8 py-3 rounded-xl font-semibold hover:bg-[#5ab4ff] transition-all shadow-md hover:shadow-[#3fa0ff]/30"
                     >
                         Demander un devis
